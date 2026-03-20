@@ -1,0 +1,11 @@
+{
+  "name": "pinterest-crochet-scheduler",
+  "version": "1.0.0",
+  "scripts": {
+    "generate": "node generate-pins.js"
+  },
+  "dependencies": {
+    "node-fetch": "^2.7.0",
+    "form-data": "^4.0.0"
+  }
+}
